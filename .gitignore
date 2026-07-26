@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+*.index
+dbs/translation_memory/*.faiss
+dbs/glossary/*.faiss
+dbs/style_examples/chroma_db/
+.pytest_cache/
+.DS_Store
+*.log

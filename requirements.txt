@@ -1,0 +1,11 @@
+langgraph==0.2.60
+langchain-core==0.3.29
+groq==0.13.1
+faiss-cpu==1.9.0
+chromadb==0.5.23
+sentence-transformers==3.3.1
+streamlit==1.41.1
+python-dotenv==1.0.1
+numpy==1.26.4
+rank-bm25==0.2.2
+pytest==8.3.4
